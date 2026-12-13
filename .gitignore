@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+*.json
+!package.json
+!package-lock.json
+*.tfstate
+*.tfstate.backup
+.terraform/
+secrets.*
