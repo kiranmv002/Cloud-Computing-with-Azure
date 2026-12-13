@@ -15,16 +15,7 @@ Every folder has the steps I followed, the commands I ran, and a short note on w
 | 03 | Creating a server and logging into it | Compute Engine | Not started |
 | 04 | Storing and sharing files | Cloud Storage | Not started |
 | 05 | Controlling GCP from my own laptop | Cloud SDK, gcloud | Not started |
-| 06 | Running containers | Docker, Artifact Registry | Not started |
-| 07 | Setting up a MySQL database | Cloud SQL | Not started |
-| 08 | Working with a NoSQL database | Firestore | Not started |
-| 09 | Managing who can do what | IAM | Not started |
-| 10 | Hosting a simple website | Cloud Storage | Not started |
-| 11 | Deploying a function that answers HTTP requests | Cloud Functions | Not started |
-| 12 | Watching a server and setting up alerts | Cloud Monitoring | Not started |
-| 13 | Sharing traffic across several servers | Load Balancing | Not started |
-| 14 | Letting servers scale up and down on their own | Instance Groups | Not started |
-| 15 | Understanding where the money goes | Billing, Pricing Calculator | Not started |
+
 
 ## Extra labs
 Coming soon. These will be added as I finish them.
