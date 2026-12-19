@@ -1,0 +1,81 @@
+Azure Account Setup and Portal Navigation
+
+---
+
+Lab Objectives:
+By the end of this session, students will be able to:
+1. Create an Azure free account successfully
+2. Navigate the Azure Portal interface
+3. Set up cost alerts to avoid charges
+4. Understand resource groups and subscriptions
+
+---
+
+Pre-Lab Preparation:
+What Students Need:
+1. Valid email address (preferably Outlook/Hotmail, but any works)
+2. Mobile phone number (for verification)
+3. Debit/Credit card (for verification only - won't be charged)
+   - Note: Students can use parent's card with permission
+   - Alternative: Some students can pair up if card is an issue
+
+---
+
+Part A: Creating Azure Free Account
+
+Step 1: Access Azure Free Account Page
+1. Open browser and go to: https://azure.microsoft.com/free
+2. Click on **"Start free"** button
+3. You'll see "₹17585.40 free credit" offer (200 USD)
+
+Step 2: Sign in or Create Microsoft Account
+
+If you have Microsoft account: Sign in
+If not: Click "Create one"
+- Enter email or create new outlook.com address
+- Create password
+- Verify email
+
+
+Step 3: Profile Information
+Fill in the following:
+- Country/Region: India
+- First name and Last name
+- Phone number: +91 followed by your number
+- Click "Next"
+
+Step 4: Identity Verification
+Phone Verification:
+- Choose: Text me or Call me
+- Enter verification code
+- Click "Verify code"
+
+Step 5: Agreement and Credit Card
+Important Notice to Students:
+⚠️ This is ONLY for verification
+⚠️ You will NOT be charged during free trial
+⚠️ ₹17585.40 credit for 30 days + 12 months of free services
+⚠️ Must manually upgrade to pay-as-you-go after trial
+
+
+Card Information:
+- Card number
+- Expiration date
+- CVV
+- Name on card
+- Billing address (use college address if needed)
+- Click "Sign up"
+
+Step 6: Complete Setup
+- Verification process completes
+- You'll see "You're ready to start with Azure"
+- Note your credits: ₹17585.40 valid for 30 days
+
+### Common Issues and Solutions:
+| Problem | Solution |
+|---------|----------|
+| Card declined | Try different card or check international transactions enabled |
+| Phone verification fails | Use different number or wait 5 minutes |
+| Country not available | Ensure "India" is selected |
+| Email already used | Use different email or recover existing account |
+
