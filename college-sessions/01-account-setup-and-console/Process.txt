@@ -303,3 +303,46 @@ Create a Free Storage Account:
 7. Wait for deployment
 8. Click "Go to resource" when ready
 
+---
+
+Lab Assessment Questions
+
+Answer the following:
+
+1. What is your Subscription ID? _______________________
+2. How many days remain in free trial? _______________________
+3. What is the budget alert amount you set? _______________________
+4. Name 3 always-free services: _______________________
+5. Which Azure regions are in India? _______________________
+6. What is a Resource Group? _______________________
+
+---
+
+Cleanup Checklist:
+Before leaving the lab:
+- [ ] Cost alerts configured
+- [ ] Noted down Subscription ID
+- [ ] Created resource group
+- [ ] Understood portal navigation
+- [ ] Bookmarked Azure Portal
+
+---
+
+Troubleshooting Guide:
+
+| Problem | Solution |
+|---------|----------|
+| Can't create free account | Check if email was used before |
+| Portal is slow | Clear browser cache, try incognito |
+| Can't find a service | Use search bar at top |
+| Subscription not visible | Check directory in top-right |
+| Credits not showing | Wait 5 minutes, refresh portal |
+
+---
+
+Key Differences from GCP:
+- Azure uses Resource Groups vs GCP's Projects
+- Azure has 30 days free trial vs GCP's 90 days
+- Azure offers ₹17585.40 vs GCP's ₹26378.10
+- Azure Portal uses Subscriptions as billing boundary
+- Azure regions named by location (Central India) vs GCP (asia-south1)
