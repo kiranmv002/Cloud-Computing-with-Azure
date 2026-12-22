@@ -79,3 +79,227 @@ Step 6: Complete Setup
 | Country not available | Ensure "India" is selected |
 | Email already used | Use different email or recover existing account |
 
+---
+
+Part B: Understanding Azure Portal Interface
+
+Step 1: First Portal Access
+1. Go to: https://portal.azure.com
+2. Sign in with your Microsoft account
+3. Welcome Screen appears with:
+   - Quick start guides
+   - Azure services
+   - Recent resources
+
+Step 2: Portal Navigation Elements
+
+Top Navigation Bar:
+1. Portal Menu (☰):
+   - Click hamburger menu
+   - Shows all Azure services
+
+2. Search Bar:
+   - Search resources, services, docs
+   - Try searching: "virtual machines"
+
+3. Cloud Shell (>_):
+   - Terminal in browser
+
+4. Notifications (🔔):
+   - Deployment status
+   - Important alerts
+
+5. Settings (⚙️):
+   - Language & region
+   - Theme (light/dark/high contrast)
+
+6. Help + Support (?):
+   - Documentation
+
+7. Account Menu:
+   - Your email
+   - Sign out
+
+Step 3: Key Portal Sections
+
+Home:
+- Azure services: Create a Resource, Virtual machines, ..
+- Resources: Recent, Favorite
+- Navigate: Subscriptions, Resource Groups, All Resources, Dashboard
+- Tools
+- Useful Links
+
+Step 4: Understanding Azure Hierarchy
+
+Management Groups (optional)
+    ↓
+Subscriptions (billing boundary)
+    ↓
+Resource Groups (logical containers)
+    ↓
+Resources (VMs, databases, etc.)
+
+---
+
+Part C: Subscription and Resource Groups
+
+Understanding Subscriptions:
+- Subscription = Billing boundary for Azure resources
+- Free account creates one subscription automatically
+- All resources must belong to a subscription
+
+Step 1: View Your Subscription
+1. Click Subscriptions** in left menu
+2. Click on your subscription (likely "Azure subscription 1")
+3. Note down:
+   - Subscription Name: ________________
+   - Subscription ID: ________________
+   - Status: Active
+
+Step 2: Check Free Credits
+1. In subscription/cost management->billing
+
+Step 3: Create First Resource Group
+Resource groups organize related resources together.
+
+1. Go to Resource groups (left menu)
+2. Click "+ Create"
+3. Fill details:
+   Subscription: [Your subscription]
+   Resource group: rg-cloud-lab
+   Region: Central India (or South India)
+ 
+4. Click "Review + create"
+5. Click "Create"
+6. Wait for "Deployment succeeded" notification
+
+Step 4: Explore Resource Group
+1. Go to Resource groups
+2. Click rg-cloud-lab
+3. Note the sections:
+   - Overview
+   - Activity log
+   - Access control (IAM)
+   - Tags
+   - Settings
+
+---
+
+Part D: Setting Up Cost Management and Alerts
+
+Why Cost Alerts are Critical:
+- Track free credit usage
+- Avoid unexpected charges
+- Monitor spending patterns
+
+Step 1: Access Cost Management
+1. Search for "Cost Management" in top search bar
+2. Click "Cost Management + Billing"
+3. Click Cost Management in left menu
+
+Step 2: View Current Usage
+1. Click Cost analysis
+
+Step 3: Create Budget Alert
+1. Click Budgets
+2. Click "+ Add"
+3. Scope Configuration:
+   Budget name: Monthly-Lab-Budget
+   Reset period: Monthly
+   Creation date: Today's date
+   Expiration date: One year from now
+ 
+4. Budget Amount:
+   Budget amount: 3000 INR
+
+5. Alert Conditions:
+   - Click "+ Add alert condition"
+   - Create multiple alerts:
+   Alert 1: 50% of budget (₹1,500)
+   Alert 2: 75% of budget (₹2,250)
+   Alert 3: 90% of budget (₹2,700)
+   Alert 4: 100% of budget (₹3,000)
+
+6. Alert Recipients:
+   - Add your email address
+   - Language: English
+
+7. Click "Create" to save budget
+
+---
+
+Part E: Exploring Free Tier Services
+
+Azure Free Account Includes:
+
+1. First 30 days:
+   - ₹17585.40 credit to use any service
+
+2. 12 months free (popular services):
+   - 750 hours B1S Windows Virtual Machine
+   - 750 hours B1S Linux Virtual Machine  
+   - 64 GB x 2 Managed Disks
+   - 5 GB Blob Storage
+   - 250 GB SQL Database
+
+3. Always free (25+ services):
+   - 1 million Function requests/month
+   - 55+ other services with limits
+
+Activity: Explore Free Services
+1. Go to: https://azure.microsoft.com/free
+2. Scroll to "Free services" section
+3. Identify 5 always-free services:
+
+| Service | Always Free Limit |
+|---------|------------------|
+| Azure Functions | 1 million requests |
+| Azure DevOps | 5 users |
+| App Service | 10 web apps |
+| Azure Cosmos DB | 1000 RU/s, 25 GB |
+| Storage | 5 GB LRS |
+
+---
+
+Part F: Azure Regions and Best Practices
+
+Azure Regions in India:
+1. Central India (Pune)
+2. South India (Chennai)
+
+Choose Region Based On:
+- Proximity: Closer = lower latency
+- Services: Not all services in all regions
+- Cost: Prices vary by region
+
+Best Practices:
+✅ DO: Use Central or South India regions
+✅ DO: Set up cost alerts immediately
+✅ DO: Delete unused resources
+✅ DO: Use free tier services when learning
+✅ DO: Tag resources for organization
+❌ DON'T: Create resources without checking region
+❌ DON'T: Ignore cost alerts
+❌ DON'T: Share account credentials
+❌ DON'T: Leave expensive services running
+
+---
+
+Part G: Creating First Azure Resource
+
+Create a Free Storage Account:
+1. Click "Create a resource"
+2. Search for "Storage account"
+3. Click **"Create"**
+4. Fill basics:
+   Subscription: [Your subscription]
+   Resource group: rg-cloud-lab
+   Storage account name: stcloudlab[yourrollnumber]
+   Region: Central India/South India
+   Performance: Standard
+   Redundancy: LRS (Locally-redundant storage)
+5. Click "Review + create"
+6. Click "Create"
+7. Wait for deployment
+8. Click "Go to resource" when ready
+
